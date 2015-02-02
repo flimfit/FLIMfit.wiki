@@ -41,17 +41,14 @@
 
 Consider including the following control/calibration wells in your plate
 
-1. **Suitable controls **(will depend on sample), consider
+1. **Suitable controls** (will depend on sample), consider
     * Donor alone
     * Positive control (e.g. constitutively active protein)
     * Negative control (non-binding partner)
     * Donor with free acceptor
-
 2. **Empty well** with same imaging media
-    * Treat the same as the other wells during plate setup during media changes
-
+    * Treat the same as the other wells during plate setup during media change
 3. **Untransfected cells**
-
 4. **Reference dye** 
 
 Other issues to consider include
