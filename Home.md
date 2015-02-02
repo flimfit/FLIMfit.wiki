@@ -1,5 +1,1 @@
-Welcome to the *FLIMfit* wiki.
-
-Checklists for FLIM experiments:
-   - [[Multiphoton TCSPC Checklist]]
-   - [[Time gated FLIM Checklist]]
+Please see http://flimfit.readthedocs.org/ for FLIMfit documentation
