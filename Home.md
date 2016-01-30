@@ -1,1 +1,1 @@
-Please see http://flimfit.readthedocs.org/ for FLIMfit documentation
+Please see http://docs.flimfit.org/ for FLIMfit documentation
